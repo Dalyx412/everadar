@@ -1,0 +1,975 @@
+﻿--------- beginning of main
+03-02 01:43:19.729 30366 30366 D EveRadarDebug: Frame [1772383399553] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:19.729 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 7 - 4, 20)
+03-02 01:43:19.729 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 20 - 2, 36)
+03-02 01:43:20.140 30366 30366 D EveRadarDebug: Frame [1772383400063] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:20.140 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:20.140 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掔エ鐨勬剰蹇? | ROI: Rect(0, 20 - 3, 34)
+03-02 01:43:20.661 30366 30366 D EveRadarDebug: Frame [1772383400577] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:20.661 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:20.661 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 15 - 1, 30)
+03-02 01:43:21.151 30366 30366 D EveRadarDebug: Frame [1772383401083] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:21.151 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 2, 15)
+03-02 01:43:21.151 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 15 - 3, 29)
+03-02 01:43:21.661 30366 30366 D EveRadarDebug: Frame [1772383401589] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:21.661 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 14)
+03-02 01:43:21.661 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:22.194 30366 30366 D EveRadarDebug: Frame [1772383402099] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:22.194 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏? | ROI: Rect(0, 0 - 2, 15)
+03-02 01:43:22.194 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 14 - 1, 29)
+03-02 01:43:22.680 30366 30366 D EveRadarDebug: Frame [1772383402608] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:22.680 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 14)
+03-02 01:43:22.680 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:23.202 30366 30366 D EveRadarDebug: Frame [1772383403117] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:23.202 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:23.202 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 14 - 1, 30)
+03-02 01:43:23.733 30366 30366 D EveRadarDebug: Frame [1772383403629] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:23.733 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹀簵鍏嬫帶' | ROI: Rect(0, 0 - 3, 12)
+03-02 01:43:23.733 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:24.238 30366 30366 D EveRadarDebug: Frame [1772383404137] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:24.238 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'|鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 8 - 2, 22)
+03-02 01:43:24.787 30366 30366 D EveRadarDebug: Frame [1772383404652] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:24.787 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏勭敓' | ROI: Rect(0, 0 - 4, 10)
+03-02 01:43:24.787 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:43:25.304 30366 30366 D EveRadarDebug: Frame [1772383405164] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:25.304 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏? | ROI: Rect(0, 0 - 5, 10)
+03-02 01:43:25.304 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 9 - 4, 23)
+03-02 01:43:25.785 30366 30366 D EveRadarDebug: Frame [1772383405667] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:25.785 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓キ鎷夋剰蹇?
+03-02 01:43:26.314 30366 30366 D EveRadarDebug: Frame [1772383406181] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:26.314 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:26.825 30366 30366 D EveRadarDebug: Frame [1772383406689] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:26.825 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:27.304 30366 30366 D EveRadarDebug: Frame [1772383407194] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:27.304 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:43:27.825 30366 30366 D EveRadarDebug: Frame [1772383407704] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:27.825 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:28.333 30366 30366 D EveRadarDebug: Frame [1772383408215] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:28.333 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:28.333 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 13 - 2, 30)
+03-02 01:43:28.840 30366 30366 D EveRadarDebug: Frame [1772383408729] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:28.840 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓澅鐨勬剰蹇?
+03-02 01:43:29.369 30366 30366 D EveRadarDebug: Frame [1772383409239] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:29.369 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹀僵鍏? | ROI: Rect(0, 0 - 2, 15)
+03-02 01:43:29.369 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 16 - 4, 30)
+03-02 01:43:29.877 30366 30366 D EveRadarDebug: Frame [1772383409743] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:29.877 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁嫢鍏嬩笣' | ROI: Rect(0, 7 - 3, 24)
+03-02 01:43:29.877 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=鑺掓灉鐨勬剰蹇?
+03-02 01:43:30.364 30366 30366 D EveRadarDebug: Frame [1772383410248] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:30.364 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁€呭厠' | ROI: Rect(0, 8 - 5, 25)
+03-02 01:43:30.364 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=鑺掓灉鐨勬剰瑾?
+03-02 01:43:30.896 30366 30366 D EveRadarDebug: Frame [1772383410761] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:30.896 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'u鑺掓灉鐨勬剰蹇?
+03-02 01:43:30.896 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 3 - 4, 22)
+03-02 01:43:31.384 30366 30366 D EveRadarDebug: Frame [1772383411275] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:31.384 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 5 - 3, 21)
+03-02 01:43:31.384 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:43:31.916 30366 30366 D EveRadarDebug: Frame [1772383411782] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:31.916 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:43:31.916 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 4 - 4, 22)
+03-02 01:43:32.366 30366 30366 D EveRadarDebug: Frame [1772383412283] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:32.366 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 3 - 2, 21)
+03-02 01:43:32.366 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 20 - 3, 36)
+03-02 01:43:32.909 30366 30366 D EveRadarDebug: Frame [1772383412797] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:32.909 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 3 - 7, 22)
+03-02 01:43:32.909 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 20 - 2, 37)
+03-02 01:43:33.421 30366 30366 D EveRadarDebug: Frame [1772383413306] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:33.421 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 3 - 4, 21)
+03-02 01:43:33.421 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 21 - 4, 36)
+03-02 01:43:33.938 30366 30366 D EveRadarDebug: Frame [1772383413813] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:33.938 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 20)
+03-02 01:43:33.938 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰' | ROI: Rect(0, 18 - 2, 35)
+03-02 01:43:34.423 30366 30366 D EveRadarDebug: Frame [1772383414323] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:34.423 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹀崡鍏掔敓' | ROI: Rect(0, 0 - 5, 12)
+03-02 01:43:34.423 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 10 - 2, 28)
+03-02 01:43:34.933 30366 30366 D EveRadarDebug: Frame [1772383414835] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:34.933 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹀厭涓? | ROI: Rect(0, 0 - 4, 14)
+03-02 01:43:34.933 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 11 - 4, 27)
+03-02 01:43:35.443 30366 30366 D EveRadarDebug: Frame [1772383415342] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:35.443 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 15)
+03-02 01:43:35.443 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 14 - 3, 30)
+03-02 01:43:35.967 30366 30366 D EveRadarDebug: Frame [1772383415858] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:35.967 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 15)
+03-02 01:43:35.967 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'1鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 13 - 2, 30)
+03-02 01:43:36.508 30366 30366 D EveRadarDebug: Frame [1772383416365] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:36.508 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 15)
+03-02 01:43:36.508 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 13 - 2, 30)
+03-02 01:43:36.982 30366 30366 D EveRadarDebug: Frame [1772383416871] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:36.982 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 1, 15)
+03-02 01:43:36.982 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 11 - 1, 31)
+03-02 01:43:37.493 30366 30366 D EveRadarDebug: Frame [1772383417379] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:37.493 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁€呭厠' | ROI: Rect(0, 0 - 1, 15)
+03-02 01:43:37.493 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 13 - 1, 30)
+03-02 01:43:38.045 30366 30366 D EveRadarDebug: Frame [1772383417893] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:38.045 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁€呭厠涓? | ROI: Rect(0, 0 - 1, 15)
+03-02 01:43:38.045 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'1鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 14 - 2, 31)
+03-02 01:43:38.513 30366 30366 D EveRadarDebug: Frame [1772383418402] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:38.513 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹀厠涓? | ROI: Rect(0, 0 - 2, 15)
+03-02 01:43:38.513 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'1鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 15 - 4, 30)
+03-02 01:43:39.023 30366 30366 D EveRadarDebug: Frame [1772383418908] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:39.494 30366 30366 D EveRadarDebug: Frame [1772383419418] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:40.011 30366 30366 D EveRadarDebug: Frame [1772383419929] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:40.540 30366 30366 D EveRadarDebug: Frame [1772383420443] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:41.027 30366 30366 D EveRadarDebug: Frame [1772383420946] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:41.540 30366 30366 D EveRadarDebug: Frame [1772383421456] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:42.071 30366 30366 D EveRadarDebug: Frame [1772383421963] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:42.594 30366 30366 D EveRadarDebug: Frame [1772383422484] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:43.092 30366 30366 D EveRadarDebug: Frame [1772383422991] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:43.601 30366 30366 D EveRadarDebug: Frame [1772383423492] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:44.110 30366 30366 D EveRadarDebug: Frame [1772383424002] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:44.592 30366 30366 D EveRadarDebug: Frame [1772383424511] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:45.128 30366 30366 D EveRadarDebug: Frame [1772383425025] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:45.615 30366 30366 D EveRadarDebug: Frame [1772383425535] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:46.156 30366 30366 D EveRadarDebug: Frame [1772383426045] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:46.655 30366 30366 D EveRadarDebug: Frame [1772383426553] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:47.145 30366 30366 D EveRadarDebug: Frame [1772383427064] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:47.719 30366 30366 D EveRadarDebug: Frame [1772383427567] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:43:47.719 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'oon2'
+03-02 01:43:48.200 30366 30366 D EveRadarDebug: Frame [1772383428067] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:43:48.200 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍏?
+03-02 01:43:48.200 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'灞?'
+03-02 01:43:48.716 30366 30366 D EveRadarDebug: Frame [1772383428578] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'95'
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'|鑺掓灉鐨勬剰蹇?
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'Moon啪i' | ROI: Rect(15, 104 - 31, 115)
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'E鍙ゆ湀涓€鍒€' | ROI: Rect(0, 116 - 8, 127)
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'姘村埌鎴? | ROI: Rect(0, 127 - 6, 132)
+03-02 01:43:48.716 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬫€?
+03-02 01:43:49.255 30366 30366 D EveRadarDebug: Frame [1772383429088] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏掔敓'
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰瑾?
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍥組oonZ1' | ROI: Rect(0, 100 - 6, 111)
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鈻犲彜鏈堜竴鍒€' | ROI: Rect(0, 112 - 6, 125)
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'E姘村埌鏋滄垚' | ROI: Rect(0, 125 - 9, 132)
+03-02 01:43:49.255 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:49.747 30366 30366 D EveRadarDebug: Frame [1772383429597] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:43:49.747 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁嫢鍏嬩笣'
+03-02 01:43:49.747 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍥組oonZ1' | ROI: Rect(0, 101 - 7, 112)
+03-02 01:43:49.747 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍙ゆ湀涓€鍒€' | ROI: Rect(0, 112 - 5, 126)
+03-02 01:43:49.747 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'1姘村埌娓犳垚' | ROI: Rect(2, 124 - 20, 132)
+03-02 01:43:49.747 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:49.747 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰'
+03-02 01:43:50.239 30366 30366 D EveRadarDebug: Frame [1772383430101] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:43:50.239 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:50.239 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰鐥?
+03-02 01:43:50.239 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'WMoonZ1' | ROI: Rect(0, 101 - 14, 113)
+03-02 01:43:50.239 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鈻犲彜鏈堜竴鍒€' | ROI: Rect(0, 114 - 6, 126)
+03-02 01:43:50.239 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍥芥按鍔夋灉鎴? | ROI: Rect(0, 124 - 6, 132)
+03-02 01:43:50.239 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:50.746 30366 30366 D EveRadarDebug: Frame [1772383430611] | cropped: 235x132 | Total:7 | E:0 | F:0 | N:7
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 2, 11)
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'S5' | ROI: Rect(0, 86 - 17, 98)
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'WMoonZ1' | ROI: Rect(1, 103 - 17, 114)
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍙ゆ湀涓€鍒€' | ROI: Rect(0, 114 - 7, 126)
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'姘村埌鎴? | ROI: Rect(0, 127 - 8, 132)
+03-02 01:43:50.746 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:51.246 30366 30366 D EveRadarDebug: Frame [1772383431126] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'-鐡﹁鍏嬩笣' | ROI: Rect(0, 0 - 3, 11)
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'銇?'
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍙ゆ湀涓€鍒€' | ROI: Rect(0, 116 - 7, 128)
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍥芥按鍒版笭鎴? | ROI: Rect(0, 126 - 10, 132)
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'MoonZi' | ROI: Rect(17, 104 - 33, 115)
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1鑺掓灉鐨勬剰蹇?
+03-02 01:43:51.246 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁嫢鍏嬩笣'
+03-02 01:43:51.755 30366 30366 D EveRadarDebug: Frame [1772383431632] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹀厠涓? | ROI: Rect(0, 0 - 1, 14)
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'MoonZ1' | ROI: Rect(15, 105 - 30, 115)
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍙ゆ湀銉煎垁' | ROI: Rect(0, 115 - 6, 129)
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'姘村埌鏋滄垚' | ROI: Rect(0, 128 - 9, 132)
+03-02 01:43:51.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:52.310 30366 30366 D EveRadarDebug: Frame [1772383432142] | cropped: 235x132 | Total:7 | E:0 | F:0 | N:7
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'S5' | ROI: Rect(0, 84 - 15, 97)
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'MoonZ1' | ROI: Rect(7, 102 - 26, 115)
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'E鍙ゆ湀涓€鍒€' | ROI: Rect(0, 114 - 4, 127)
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'E姘撮殯鎴? | ROI: Rect(0, 125 - 8, 132)
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:43:52.310 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥借姃鏋滅殑鎰忓織'
+03-02 01:43:52.781 30366 30366 D EveRadarDebug: Frame [1772383432649] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:43:52.781 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:43:52.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鈻燤oonZ1' | ROI: Rect(0, 97 - 8, 108)
+03-02 01:43:52.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍙ゆ湀涓€' | ROI: Rect(0, 110 - 7, 123)
+03-02 01:43:52.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鈻犳按鍒版▊鎴? | ROI: Rect(0, 120 - 6, 132)
+03-02 01:43:52.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏?
+03-02 01:43:52.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰'
+03-02 01:43:53.258 30366 30366 D EveRadarDebug: Frame [1772383433157] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:53.811 30366 30366 D EveRadarDebug: Frame [1772383433672] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:53.811 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳案鏋滄垚'
+03-02 01:43:53.811 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 19 - 1, 35)
+03-02 01:43:53.811 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'1鑺掓灉鐨勬剰瑾? | ROI: Rect(0, 35 - 3, 49)
+03-02 01:43:54.322 30366 30366 D EveRadarDebug: Frame [1772383434178] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:43:54.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐧芥湀' | ROI: Rect(0, 0 - 10, 9)
+03-02 01:43:54.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:43:54.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 22 - 4, 38)
+03-02 01:43:54.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 37 - 3, 52)
+03-02 01:43:54.848 30366 30366 D EveRadarDebug: Frame [1772383434692] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:54.848 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥芥按鍒版笭鎴?
+03-02 01:43:54.848 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 20 - 10, 36)
+03-02 01:43:54.848 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:55.334 30366 30366 D EveRadarDebug: Frame [1772383435196] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:55.334 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:43:55.334 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 21 - 9, 37)
+03-02 01:43:55.334 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 37 - 3, 51)
+03-02 01:43:55.821 30366 30366 D EveRadarDebug: Frame [1772383435704] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:43:55.821 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'1鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 37 - 4, 51)
+03-02 01:43:55.821 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍙ゆ湀' | ROI: Rect(0, 0 - 5, 11)
+03-02 01:43:55.821 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:43:55.821 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 20 - 5, 38)
+03-02 01:43:56.341 30366 30366 D EveRadarDebug: Frame [1772383436217] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:56.341 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:56.341 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:43:56.341 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 18 - 5, 35)
+03-02 01:43:56.831 30366 30366 D EveRadarDebug: Frame [1772383436720] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:56.831 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:43:56.831 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 18 - 4, 31)
+03-02 01:43:56.831 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:43:57.337 30366 30366 D EveRadarDebug: Frame [1772383437230] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:57.337 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:43:57.337 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 15 - 1, 31)
+03-02 01:43:57.337 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 28 - 3, 45)
+03-02 01:43:57.834 30366 30366 D EveRadarDebug: Frame [1772383437739] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:57.834 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:57.834 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'-姘村埌娓犳垚'
+03-02 01:43:57.834 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 13 - 5, 28)
+03-02 01:43:58.394 30366 30366 D EveRadarDebug: Frame [1772383438253] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:43:58.394 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'J姘村埌鏋滄垚' | ROI: Rect(0, 0 - 2, 13)
+03-02 01:43:58.394 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁€呭厠涓? | ROI: Rect(0, 9 - 2, 27)
+03-02 01:43:58.394 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:43:58.877 30366 30366 D EveRadarDebug: Frame [1772383438767] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:59.352 30366 30366 D EveRadarDebug: Frame [1772383439268] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:43:59.894 30366 30366 D EveRadarDebug: Frame [1772383439781] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:00.398 30366 30366 D EveRadarDebug: Frame [1772383440298] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:00.927 30366 30366 D EveRadarDebug: Frame [1772383440799] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:00.927 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=鍙ゆ湀涓€鍒€'
+03-02 01:44:00.927 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:00.927 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 32 - 10, 47)
+03-02 01:44:00.927 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍥借姃鏋滅殑鎰忓織' | ROI: Rect(0, 46 - 1, 60)
+03-02 01:44:01.431 30366 30366 D EveRadarDebug: Frame [1772383441309] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:01.431 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 19 - 6, 32)
+03-02 01:44:01.431 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'u鑺掓灉鐨勬剰蹇?
+03-02 01:44:01.431 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:44:01.937 30366 30366 D EveRadarDebug: Frame [1772383441820] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:01.937 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:01.937 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁€呭厠涓? | ROI: Rect(0, 12 - 6, 28)
+03-02 01:44:01.937 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 26 - 3, 41)
+03-02 01:44:02.469 30366 30366 D EveRadarDebug: Frame [1772383442328] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:44:02.469 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 7 - 7, 25)
+03-02 01:44:02.469 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:02.935 30366 30366 D EveRadarDebug: Frame [1772383442842] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:44:02.935 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 7 - 10, 20)
+03-02 01:44:02.935 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鑺掓灉鐨勬剰蹇? | ROI: Rect(0, 20 - 2, 36)
+03-02 01:44:03.470 30366 30366 D EveRadarDebug: Frame [1772383443342] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:03.897 30366 30366 D EveRadarDebug: Frame [1772383443850] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:04.448 30366 30366 D EveRadarDebug: Frame [1772383444384] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:04.970 30366 30366 D EveRadarDebug: Frame [1772383444890] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:05.523 30366 30366 D EveRadarDebug: Frame [1772383445415] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:06.020 30366 30366 D EveRadarDebug: Frame [1772383445919] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:06.492 30366 30366 D EveRadarDebug: Frame [1772383446427] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:07.034 30366 30366 D EveRadarDebug: Frame [1772383446935] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:07.502 30366 30366 D EveRadarDebug: Frame [1772383447439] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:08.049 30366 30366 D EveRadarDebug: Frame [1772383447942] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:08.535 30366 30366 D EveRadarDebug: Frame [1772383448455] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:09.069 30366 30366 D EveRadarDebug: Frame [1772383448963] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:09.579 30366 30366 D EveRadarDebug: Frame [1772383449469] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:10.087 30366 30366 D EveRadarDebug: Frame [1772383449985] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:10.612 30366 30366 D EveRadarDebug: Frame [1772383450529] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:11.157 30366 30366 D EveRadarDebug: Frame [1772383451037] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:11.655 30366 30366 D EveRadarDebug: Frame [1772383451541] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:12.161 30366 30366 D EveRadarDebug: Frame [1772383452048] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:12.673 30366 30366 D EveRadarDebug: Frame [1772383452566] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:13.254 30366 30366 D EveRadarDebug: Frame [1772383453098] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:13.769 30366 30366 D EveRadarDebug: Frame [1772383453616] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:13.769 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鍥組oonZ1' | ROI: Rect(1, 130 - 22, 132)
+03-02 01:44:13.769 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'&5'
+03-02 01:44:13.769 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:13.769 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑰佹キ绱勬剰蹇?
+03-02 01:44:14.282 30366 30366 D EveRadarDebug: Frame [1772383454120] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:14.282 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'&5'
+03-02 01:44:14.282 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'SMoonZI'
+03-02 01:44:14.282 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘?
+03-02 01:44:14.282 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍏嬩慨'
+03-02 01:44:14.772 30366 30366 D EveRadarDebug: Frame [1772383454628] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:14.772 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'-5'
+03-02 01:44:14.772 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:14.772 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鏈堜竴鍒€'
+03-02 01:44:14.772 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村妷鏋滄垚'
+03-02 01:44:14.772 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:14.772 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:15.290 30366 30366 D EveRadarDebug: Frame [1772383455135] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:15.290 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'灞盡oonZ1'
+03-02 01:44:15.290 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=鍙ゆ湀涓€'
+03-02 01:44:15.290 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'涓夋按鍒版垚'
+03-02 01:44:15.290 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:15.290 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:15.290 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:15.779 30366 30366 D EveRadarDebug: Frame [1772383455643] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:15.779 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:15.779 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:15.779 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺儭鍒€'
+03-02 01:44:15.779 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋舵垚'
+03-02 01:44:15.779 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:16.291 30366 30366 D EveRadarDebug: Frame [1772383456152] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:16.291 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:16.291 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐩彜鏈堜竴'
+03-02 01:44:16.291 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:16.291 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:16.291 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1鑺掓灉鐨勬伅蹇?
+03-02 01:44:16.291 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:16.810 30366 30366 D EveRadarDebug: Frame [1772383456663] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:16.810 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'S5' | ROI: Rect(0, 128 - 15, 132)
+03-02 01:44:16.810 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:16.810 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€銉?
+03-02 01:44:16.810 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘存垚'
+03-02 01:44:16.810 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:16.810 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥藉寲鏋滅殑鎰忓織'
+03-02 01:44:17.322 30366 30366 D EveRadarDebug: Frame [1772383457173] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:17.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:17.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥借姃鏋滅殑鎰忓織'
+03-02 01:44:17.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:17.322 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘村埌娓犳垚'
+03-02 01:44:17.822 30366 30366 D EveRadarDebug: Frame [1772383457681] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:17.822 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:17.822 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犲彜鏈堜竴鍒€'
+03-02 01:44:17.822 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌瑾叉垚'
+03-02 01:44:17.822 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:17.822 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥借姃鏋滅殑鎰忓織'
+03-02 01:44:18.346 30366 30366 D EveRadarDebug: Frame [1772383458197] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:18.346 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:18.346 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:18.346 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版灉鎴?
+03-02 01:44:18.346 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:18.346 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:18.346 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:18.880 30366 30366 D EveRadarDebug: Frame [1772383458702] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:18.880 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:18.880 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:18.880 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:18.880 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版灉鎴?
+03-02 01:44:18.880 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'璇哄厠'
+03-02 01:44:18.880 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'銆?'
+03-02 01:44:19.350 30366 30366 D EveRadarDebug: Frame [1772383459217] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:19.350 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:19.350 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:19.350 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E鍙ゆ湀涓€鍒€'
+03-02 01:44:19.350 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'路姘村妷鏋滄垚'
+03-02 01:44:19.350 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:19.885 30366 30366 D EveRadarDebug: Frame [1772383459727] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:19.885 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:19.885 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:19.885 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:19.885 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:19.885 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥借姃鏋滅殑鎰忓織'
+03-02 01:44:19.885 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'S5'
+03-02 01:44:20.396 30366 30366 D EveRadarDebug: Frame [1772383460261] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:20.396 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'S5'
+03-02 01:44:20.396 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1鑺掓灉鐨勬剰蹇?
+03-02 01:44:20.396 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:20.396 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥藉彜鏈堜竴鍒€'
+03-02 01:44:20.396 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鎴?
+03-02 01:44:20.396 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:20.903 30366 30366 D EveRadarDebug: Frame [1772383460773] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:20.903 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:20.903 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙よ儭涓€'
+03-02 01:44:20.903 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘村埌鏋滄垚'
+03-02 01:44:20.903 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'銇?'
+03-02 01:44:20.903 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1鑺掓灉鐨勬剰蹇?
+03-02 01:44:20.903 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:21.425 30366 30366 D EveRadarDebug: Frame [1772383461281] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:21.425 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'35'
+03-02 01:44:21.425 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:21.425 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E鍙ゆ湀涓€'
+03-02 01:44:21.425 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鎴?
+03-02 01:44:21.425 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1鑺掓灉鐨勬剰蹇?
+03-02 01:44:21.425 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹀厠涓?
+03-02 01:44:21.920 30366 30366 D EveRadarDebug: Frame [1772383461791] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:21.920 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:21.920 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=鍙ゆ湀涓€鍒€'
+03-02 01:44:21.920 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌宀告垚'
+03-02 01:44:21.920 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'J鑺掓灉鐨勬剰蹇?
+03-02 01:44:21.920 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠'
+03-02 01:44:22.426 30366 30366 D EveRadarDebug: Frame [1772383462301] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:22.426 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'bonZ1' | ROI: Rect(0, 131 - 2, 132)
+03-02 01:44:22.426 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鏈堜竴鍒€'
+03-02 01:44:22.426 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'娓犳垚'
+03-02 01:44:22.426 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐨勬剰蹇?
+03-02 01:44:22.924 30366 30366 D EveRadarDebug: Frame [1772383462809] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:23.401 30366 30366 D EveRadarDebug: Frame [1772383463317] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:23.946 30366 30366 D EveRadarDebug: Frame [1772383463826] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:24.455 30366 30366 D EveRadarDebug: Frame [1772383464333] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:25.010 30366 30366 D EveRadarDebug: Frame [1772383464847] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:25.010 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:25.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'MoonZ1' | ROI: Rect(0, 130 - 8, 132)
+03-02 01:44:25.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:25.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:25.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:25.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:25.532 30366 30366 D EveRadarDebug: Frame [1772383465379] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:25.532 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:25.532 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:25.532 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:25.532 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鎴?
+03-02 01:44:25.532 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁嫢鍏?
+03-02 01:44:25.532 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:26.021 30366 30366 D EveRadarDebug: Frame [1772383465889] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:26.021 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹀厠'
+03-02 01:44:26.021 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃妤殑鎰忓織'
+03-02 01:44:26.021 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZi'
+03-02 01:44:26.021 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙よ儭涓€'
+03-02 01:44:26.021 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:26.550 30366 30366 D EveRadarDebug: Frame [1772383466399] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:26.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:26.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:26.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'涓夊彜鏈堜竴'
+03-02 01:44:26.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=姘村埌娓犳垚'
+03-02 01:44:26.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹀厠椁?
+03-02 01:44:26.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:27.049 30366 30366 D EveRadarDebug: Frame [1772383466915] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:27.049 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀'
+03-02 01:44:27.049 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌妯傛垚'
+03-02 01:44:27.049 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:27.049 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:27.049 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:27.049 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:27.525 30366 30366 D EveRadarDebug: Frame [1772383467416] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:27.525 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:27.525 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'銇?'
+03-02 01:44:27.525 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犲彜鏈堜竴鍒€'
+03-02 01:44:27.525 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌妯傛垚'
+03-02 01:44:27.525 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏?
+03-02 01:44:27.525 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:28.060 30366 30366 D EveRadarDebug: Frame [1772383467924] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:28.060 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:28.060 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:28.060 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:28.060 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:28.060 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:28.060 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勫織'
+03-02 01:44:28.575 30366 30366 D EveRadarDebug: Frame [1772383468435] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:28.575 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:28.575 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:28.575 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀銉?
+03-02 01:44:28.575 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:28.575 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹀厠涓?
+03-02 01:44:28.575 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'S5'
+03-02 01:44:29.101 30366 30366 D EveRadarDebug: Frame [1772383468953] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:29.101 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:29.101 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:29.101 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=鍙ゆ湀涓€鍒€'
+03-02 01:44:29.101 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=姘村埌妯傛垚'
+03-02 01:44:29.101 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掔殑鎰忓織'
+03-02 01:44:29.609 30366 30366 D EveRadarDebug: Frame [1772383469456] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:29.609 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:29.609 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:29.609 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'涓夊彜鏈堛兗'
+03-02 01:44:29.609 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:29.609 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡︽腐鍏嬩笣'
+03-02 01:44:29.609 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:30.099 30366 30366 D EveRadarDebug: Frame [1772383469964] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:30.099 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:30.099 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏉辨剰蹇?
+03-02 01:44:30.099 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:30.099 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:30.099 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:30.099 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'銈?'
+03-02 01:44:30.589 30366 30366 D EveRadarDebug: Frame [1772383470474] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:31.111 30366 30366 D EveRadarDebug: Frame [1772383470990] | cropped: 235x132 | Total:2 | E:0 | F:0 | N:2
+03-02 01:44:31.111 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣銆? | ROI: Rect(0, 9 - 16, 29)
+03-02 01:44:31.111 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:31.627 30366 30366 D EveRadarDebug: Frame [1772383471492] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:31.627 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:44:31.627 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 18 - 8, 33)
+03-02 01:44:31.627 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃妤殑鎰忎綋'
+03-02 01:44:32.143 30366 30366 D EveRadarDebug: Frame [1772383471999] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:32.143 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犲埌娓犳垚'
+03-02 01:44:32.143 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 20 - 7, 36)
+03-02 01:44:32.143 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:32.628 30366 30366 D EveRadarDebug: Frame [1772383472517] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:32.628 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'"鑺掓灉鐨勬剰蹇?
+03-02 01:44:32.628 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:32.628 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 15 - 5, 33)
+03-02 01:44:33.117 30366 30366 D EveRadarDebug: Frame [1772383473021] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:33.117 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:33.117 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:33.117 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'鐡﹁鍏嬩笣' | ROI: Rect(0, 13 - 5, 32)
+03-02 01:44:33.649 30366 30366 D EveRadarDebug: Frame [1772383473527] | cropped: 235x132 | Total:1 | E:0 | F:0 | N:1
+03-02 01:44:33.649 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'Meor' | ROI: Rect(0, 128 - 6, 132)
+03-02 01:44:34.169 30366 30366 D EveRadarDebug: Frame [1772383474041] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:34.169 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'灞?'
+03-02 01:44:34.169 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鏈湀涓€鍒€'
+03-02 01:44:34.169 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:34.169 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1姘村妷娓犳垚'
+03-02 01:44:34.169 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹀厠'
+03-02 01:44:34.169 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:34.714 30366 30366 D EveRadarDebug: Frame [1772383474555] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:34.714 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:34.714 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:34.714 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥芥按鍒版垚'
+03-02 01:44:34.714 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:34.714 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥借姃鏋滅殑鎰忓織'
+03-02 01:44:34.714 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'95'
+03-02 01:44:35.211 30366 30366 D EveRadarDebug: Frame [1772383475055] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:35.211 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:35.211 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:35.211 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒拌鎴?
+03-02 01:44:35.211 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'S5' | ROI: Rect(0, 129 - 7, 132)
+03-02 01:44:35.211 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:35.211 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:35.681 30366 30366 D EveRadarDebug: Frame [1772383475563] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:35.681 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:35.681 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍑?'
+03-02 01:44:35.681 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:35.681 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥芥按鍒版▊鎴?
+03-02 01:44:35.681 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁爆鍏嬩笣'
+03-02 01:44:35.681 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:36.208 30366 30366 D EveRadarDebug: Frame [1772383476070] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:36.208 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:36.208 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'25'
+03-02 01:44:36.208 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:36.208 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌瑾叉垚'
+03-02 01:44:36.208 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐪熻嫢鍏?
+03-02 01:44:36.208 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1鑺掓灉鐨勬剰蹇?
+03-02 01:44:36.755 30366 30366 D EveRadarDebug: Frame [1772383476590] | cropped: 235x132 | Total:6 | E:0 | F:0 | N:6
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鎴?
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犺姃鏋滅殑鎰忓織'
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌瑾?
+03-02 01:44:36.755 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:37.221 30366 30366 D EveRadarDebug: Frame [1772383477092] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:37.221 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:37.221 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犲彜鏈堜竴鍒€'
+03-02 01:44:37.221 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'1姘村埌鍘熸垚'
+03-02 01:44:37.221 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'35'
+03-02 01:44:37.221 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:37.221 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:37.730 30366 30366 D EveRadarDebug: Frame [1772383477603] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:37.730 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:37.730 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犲彜鏈堜竴鍒€'
+03-02 01:44:37.730 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:37.730 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:37.730 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:37.730 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:38.252 30366 30366 D EveRadarDebug: Frame [1772383478110] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:38.252 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:38.252 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:38.252 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犲彜鏈堝垁'
+03-02 01:44:38.252 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘村埌鏈垫垚'
+03-02 01:44:38.252 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:38.252 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:38.781 30366 30366 D EveRadarDebug: Frame [1772383478625] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:38.781 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'25'
+03-02 01:44:38.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鎰忓織'
+03-02 01:44:38.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:38.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥藉彜鏈堜竴'
+03-02 01:44:38.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村鍘熸垚'
+03-02 01:44:38.781 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:39.289 30366 30366 D EveRadarDebug: Frame [1772383479133] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:39.289 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:39.289 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:39.289 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:39.289 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘村埌娓犳垚'
+03-02 01:44:39.289 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:39.289 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:39.824 30366 30366 D EveRadarDebug: Frame [1772383479643] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:39.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:39.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:39.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村妷瑾叉垚'
+03-02 01:44:39.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:40.311 30366 30366 D EveRadarDebug: Frame [1772383480149] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:40.311 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'WMoonZ1'
+03-02 01:44:40.311 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'銇?'
+03-02 01:44:40.311 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:40.311 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鍘熸垚'
+03-02 01:44:40.311 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:40.311 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:40.824 30366 30366 D EveRadarDebug: Frame [1772383480661] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:40.824 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'&5'
+03-02 01:44:40.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:40.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:40.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'B鍙ゆ湀涓€'
+03-02 01:44:40.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘村埌鏋滄垚'
+03-02 01:44:40.824 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬫€?
+03-02 01:44:41.295 30366 30366 D EveRadarDebug: Frame [1772383481165] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:41.295 30366 30366 D EveRadarDebug:  -> [NEUTRAL/GRAY] TEXT:'S5' | ROI: Rect(0, 130 - 7, 132)
+03-02 01:44:41.295 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'Moon啪i'
+03-02 01:44:41.295 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E鍙ゆ湀銉?
+03-02 01:44:41.295 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'E姘村埌鏋滄垚'
+03-02 01:44:41.295 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:41.761 30366 30366 D EveRadarDebug: Frame [1772383481677] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:42.296 30366 30366 D EveRadarDebug: Frame [1772383482183] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:42.808 30366 30366 D EveRadarDebug: Frame [1772383482690] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:43.278 30366 30366 D EveRadarDebug: Frame [1772383483197] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:43.768 30366 30366 D EveRadarDebug: Frame [1772383483698] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:44.275 30366 30366 D EveRadarDebug: Frame [1772383484199] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:44.779 30366 30366 D EveRadarDebug: Frame [1772383484729] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:45.312 30366 30366 D EveRadarDebug: Frame [1772383485232] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:45.842 30366 30366 D EveRadarDebug: Frame [1772383485734] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:46.356 30366 30366 D EveRadarDebug: Frame [1772383486271] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:46.932 30366 30366 D EveRadarDebug: Frame [1772383486781] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:47.417 30366 30366 D EveRadarDebug: Frame [1772383487284] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:47.991 30366 30366 D EveRadarDebug: Frame [1772383487807] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:47.991 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:47.991 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:47.991 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:47.991 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓灉鐨勬剰蹇?
+03-02 01:44:47.991 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:48.477 30366 30366 D EveRadarDebug: Frame [1772383488337] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:48.477 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'-5'
+03-02 01:44:48.477 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:48.477 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘存垚'
+03-02 01:44:48.477 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑺掓キ绱勬剰鎬?
+03-02 01:44:49.010 30366 30366 D EveRadarDebug: Frame [1772383488856] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:49.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'loonZ1'
+03-02 01:44:49.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鏈堜竴鍒€'
+03-02 01:44:49.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'3瑾叉垚'
+03-02 01:44:49.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'璇稿厠涓?
+03-02 01:44:49.010 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'涓夋灉鐨勬剰蹇?
+03-02 01:44:49.480 30366 30366 D EveRadarDebug: Frame [1772383489358] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:49.480 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:49.480 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:49.480 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:49.480 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙よ儭涓€鍒€'
+03-02 01:44:49.480 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:50.004 30366 30366 D EveRadarDebug: Frame [1772383489859] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:50.004 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:50.004 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:50.004 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:50.004 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鎴?
+03-02 01:44:50.004 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:50.514 30366 30366 D EveRadarDebug: Frame [1772383490372] | cropped: 235x132 | Total:4 | E:0 | F:0 | N:4
+03-02 01:44:50.514 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:50.514 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:50.514 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€鍒€'
+03-02 01:44:50.514 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌娓犳垚'
+03-02 01:44:50.514 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁鍏嬩笣'
+03-02 01:44:50.989 30366 30366 D EveRadarDebug: Frame [1772383490876] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:50.989 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鑳′竴'
+03-02 01:44:50.989 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:50.989 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:50.989 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:44:50.989 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:51.517 30366 30366 D EveRadarDebug: Frame [1772383491386] | cropped: 235x132 | Total:3 | E:0 | F:0 | N:3
+03-02 01:44:51.517 30366 30366 D EveRadarDebug:  -> [IGNORED] Invalid Text:'5'
+03-02 01:44:51.517 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:51.517 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鈻犳按鍒版笭鎴?
+03-02 01:44:51.517 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹀厠涓?
+03-02 01:44:51.993 30366 30366 D EveRadarDebug: Frame [1772383491902] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:51.993 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍥組oonZ1'
+03-02 01:44:51.993 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀涓€'
+03-02 01:44:51.993 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'=姘村埌娓犳垚'
+03-02 01:44:51.993 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'璇哄厠涓?
+03-02 01:44:51.993 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:52.550 30366 30366 D EveRadarDebug: Frame [1772383492411] | cropped: 235x132 | Total:5 | E:0 | F:0 | N:5
+03-02 01:44:52.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'MoonZ1'
+03-02 01:44:52.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鍙ゆ湀銉煎垁'
+03-02 01:44:52.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'姘村埌鏋滄垚'
+03-02 01:44:52.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'鐡﹁€呭厠涓?
+03-02 01:44:52.550 30366 30366 D EveRadarDebug:  -> [NEUTRAL] (ROI Out Of Bounds) TEXT:'浜?'
+03-02 01:44:52.988 30366 30366 D EveRadarDebug: Frame [1772383492916] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:53.538 30366 30366 D EveRadarDebug: Frame [1772383493424] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:54.041 30366 30366 D EveRadarDebug: Frame [1772383493933] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:54.544 30366 30366 D EveRadarDebug: Frame [1772383494487] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:55.084 30366 30366 D EveRadarDebug: Frame [1772383495027] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:55.637 30366 30366 D EveRadarDebug: Frame [1772383495564] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:56.173 30366 30366 D EveRadarDebug: Frame [1772383496104] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:56.703 30366 30366 D EveRadarDebug: Frame [1772383496640] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:57.251 30366 30366 D EveRadarDebug: Frame [1772383497177] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:57.789 30366 30366 D EveRadarDebug: Frame [1772383497720] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:58.329 30366 30366 D EveRadarDebug: Frame [1772383498261] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:58.845 30366 30366 D EveRadarDebug: Frame [1772383498795] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:59.382 30366 30366 D EveRadarDebug: Frame [1772383499336] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:44:59.925 30366 30366 D EveRadarDebug: Frame [1772383499875] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:00.467 30366 30366 D EveRadarDebug: Frame [1772383500406] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:01.005 30366 30366 D EveRadarDebug: Frame [1772383500945] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:01.559 30366 30366 D EveRadarDebug: Frame [1772383501484] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:02.094 30366 30366 D EveRadarDebug: Frame [1772383502021] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:02.618 30366 30366 D EveRadarDebug: Frame [1772383502560] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:03.167 30366 30366 D EveRadarDebug: Frame [1772383503098] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:03.707 30366 30366 D EveRadarDebug: Frame [1772383503635] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:04.220 30366 30366 D EveRadarDebug: Frame [1772383504173] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:04.788 30366 30366 D EveRadarDebug: Frame [1772383504714] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:05.296 30366 30366 D EveRadarDebug: Frame [1772383505247] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:05.836 30366 30366 D EveRadarDebug: Frame [1772383505787] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:06.397 30366 30366 D EveRadarDebug: Frame [1772383506331] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:06.946 30366 30366 D EveRadarDebug: Frame [1772383506865] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:07.461 30366 30366 D EveRadarDebug: Frame [1772383507401] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:08.022 30366 30366 D EveRadarDebug: Frame [1772383507942] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:08.555 30366 30366 D EveRadarDebug: Frame [1772383508478] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:09.087 30366 30366 D EveRadarDebug: Frame [1772383509017] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:09.617 30366 30366 D EveRadarDebug: Frame [1772383509558] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:10.174 30366 30366 D EveRadarDebug: Frame [1772383510095] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:10.714 30366 30366 D EveRadarDebug: Frame [1772383510632] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:11.244 30366 30366 D EveRadarDebug: Frame [1772383511169] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:11.790 30366 30366 D EveRadarDebug: Frame [1772383511709] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:12.316 30366 30366 D EveRadarDebug: Frame [1772383512243] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:12.855 30366 30366 D EveRadarDebug: Frame [1772383512786] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:13.376 30366 30366 D EveRadarDebug: Frame [1772383513321] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:13.932 30366 30366 D EveRadarDebug: Frame [1772383513860] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:14.451 30366 30366 D EveRadarDebug: Frame [1772383514399] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:15.012 30366 30366 D EveRadarDebug: Frame [1772383514939] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:15.535 30366 30366 D EveRadarDebug: Frame [1772383515474] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:16.075 30366 30366 D EveRadarDebug: Frame [1772383516014] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:16.634 30366 30366 D EveRadarDebug: Frame [1772383516552] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:17.162 30366 30366 D EveRadarDebug: Frame [1772383517087] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:17.686 30366 30366 D EveRadarDebug: Frame [1772383517626] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:18.238 30366 30366 D EveRadarDebug: Frame [1772383518170] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:18.750 30366 30366 D EveRadarDebug: Frame [1772383518703] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:19.322 30366 30366 D EveRadarDebug: Frame [1772383519243] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:19.864 30366 30366 D EveRadarDebug: Frame [1772383519779] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:20.383 30366 30366 D EveRadarDebug: Frame [1772383520315] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:20.937 30366 30366 D EveRadarDebug: Frame [1772383520855] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:21.452 30366 30366 D EveRadarDebug: Frame [1772383521393] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:22.006 30366 30366 D EveRadarDebug: Frame [1772383521933] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:22.544 30366 30366 D EveRadarDebug: Frame [1772383522472] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:23.082 30366 30366 D EveRadarDebug: Frame [1772383523008] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:23.608 30366 30366 D EveRadarDebug: Frame [1772383523545] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:24.158 30366 30366 D EveRadarDebug: Frame [1772383524084] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:24.698 30366 30366 D EveRadarDebug: Frame [1772383524622] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:25.214 30366 30366 D EveRadarDebug: Frame [1772383525160] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:25.773 30366 30366 D EveRadarDebug: Frame [1772383525698] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:26.305 30366 30366 D EveRadarDebug: Frame [1772383526236] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:26.876 30366 30366 D EveRadarDebug: Frame [1772383526774] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:27.367 30366 30366 D EveRadarDebug: Frame [1772383527313] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:27.930 30366 30366 D EveRadarDebug: Frame [1772383527850] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:28.460 30366 30366 D EveRadarDebug: Frame [1772383528388] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:28.985 30366 30366 D EveRadarDebug: Frame [1772383528927] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:29.513 30366 30366 D EveRadarDebug: Frame [1772383529464] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:30.078 30366 30366 D EveRadarDebug: Frame [1772383530004] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:30.611 30366 30366 D EveRadarDebug: Frame [1772383530540] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:31.140 30366 30366 D EveRadarDebug: Frame [1772383531079] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:31.673 30366 30366 D EveRadarDebug: Frame [1772383531617] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:32.203 30366 30366 D EveRadarDebug: Frame [1772383532157] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:32.769 30366 30366 D EveRadarDebug: Frame [1772383532693] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:33.282 30366 30366 D EveRadarDebug: Frame [1772383533231] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:33.818 30366 30366 D EveRadarDebug: Frame [1772383533771] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:34.389 30366 30366 D EveRadarDebug: Frame [1772383534310] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:34.904 30366 30366 D EveRadarDebug: Frame [1772383534846] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:35.491 30366 30366 D EveRadarDebug: Frame [1772383535389] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:35.984 30366 30366 D EveRadarDebug: Frame [1772383535924] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:36.528 30366 30366 D EveRadarDebug: Frame [1772383536460] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:37.074 30366 30366 D EveRadarDebug: Frame [1772383537003] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:37.606 30366 30366 D EveRadarDebug: Frame [1772383537537] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:38.119 30366 30366 D EveRadarDebug: Frame [1772383538072] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:38.716 30366 30366 D EveRadarDebug: Frame [1772383538614] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:39.228 30366 30366 D EveRadarDebug: Frame [1772383539150] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:39.750 30366 30366 D EveRadarDebug: Frame [1772383539689] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:40.284 30366 30366 D EveRadarDebug: Frame [1772383540227] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:40.836 30366 30366 D EveRadarDebug: Frame [1772383540765] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:41.358 30366 30366 D EveRadarDebug: Frame [1772383541309] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:41.898 30366 30366 D EveRadarDebug: Frame [1772383541841] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:42.461 30366 30366 D EveRadarDebug: Frame [1772383542380] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:42.990 30366 30366 D EveRadarDebug: Frame [1772383542923] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:43.525 30366 30366 D EveRadarDebug: Frame [1772383543457] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:44.050 30366 30366 D EveRadarDebug: Frame [1772383543995] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:44.605 30366 30366 D EveRadarDebug: Frame [1772383544534] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:45.148 30366 30366 D EveRadarDebug: Frame [1772383545071] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:45.680 30366 30366 D EveRadarDebug: Frame [1772383545609] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:46.206 30366 30366 D EveRadarDebug: Frame [1772383546148] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:46.753 30366 30366 D EveRadarDebug: Frame [1772383546684] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:47.293 30366 30366 D EveRadarDebug: Frame [1772383547219] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:47.836 30366 30366 D EveRadarDebug: Frame [1772383547761] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:48.370 30366 30366 D EveRadarDebug: Frame [1772383548298] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:48.906 30366 30366 D EveRadarDebug: Frame [1772383548843] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:49.446 30366 30366 D EveRadarDebug: Frame [1772383549374] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:50.016 30366 30366 D EveRadarDebug: Frame [1772383549913] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:50.511 30366 30366 D EveRadarDebug: Frame [1772383550450] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:51.042 30366 30366 D EveRadarDebug: Frame [1772383550991] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:51.598 30366 30366 D EveRadarDebug: Frame [1772383551526] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:52.122 30366 30366 D EveRadarDebug: Frame [1772383552066] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:52.657 30366 30366 D EveRadarDebug: Frame [1772383552604] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:53.250 30366 30366 D EveRadarDebug: Frame [1772383553142] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:53.736 30366 30366 D EveRadarDebug: Frame [1772383553680] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:54.289 30366 30366 D EveRadarDebug: Frame [1772383554217] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:54.831 30366 30366 D EveRadarDebug: Frame [1772383554756] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:55.342 30366 30366 D EveRadarDebug: Frame [1772383555293] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:55.909 30366 30366 D EveRadarDebug: Frame [1772383555835] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:56.431 30366 30366 D EveRadarDebug: Frame [1772383556369] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:56.954 30366 30366 D EveRadarDebug: Frame [1772383556904] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:57.491 30366 30366 D EveRadarDebug: Frame [1772383557449] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:58.065 30366 30366 D EveRadarDebug: Frame [1772383557984] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:58.580 30366 30366 D EveRadarDebug: Frame [1772383558524] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:59.136 30366 30366 D EveRadarDebug: Frame [1772383559060] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:45:59.673 30366 30366 D EveRadarDebug: Frame [1772383559599] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:00.208 30366 30366 D EveRadarDebug: Frame [1772383560138] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:00.757 30366 30366 D EveRadarDebug: Frame [1772383560684] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:01.281 30366 30366 D EveRadarDebug: Frame [1772383561213] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:01.832 30366 30366 D EveRadarDebug: Frame [1772383561751] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:02.342 30366 30366 D EveRadarDebug: Frame [1772383562290] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:02.911 30366 30366 D EveRadarDebug: Frame [1772383562828] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:03.434 30366 30366 D EveRadarDebug: Frame [1772383563364] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:03.990 30366 30366 D EveRadarDebug: Frame [1772383563911] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:04.494 30366 30366 D EveRadarDebug: Frame [1772383564442] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:05.042 30366 30366 D EveRadarDebug: Frame [1772383564981] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:05.588 30366 30366 D EveRadarDebug: Frame [1772383565517] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:06.111 30366 30366 D EveRadarDebug: Frame [1772383566057] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:06.676 30366 30366 D EveRadarDebug: Frame [1772383566594] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:07.201 30366 30366 D EveRadarDebug: Frame [1772383567133] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:07.720 30366 30366 D EveRadarDebug: Frame [1772383567670] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:08.268 30366 30366 D EveRadarDebug: Frame [1772383568209] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:08.818 30366 30366 D EveRadarDebug: Frame [1772383568747] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:09.366 30366 30366 D EveRadarDebug: Frame [1772383569286] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:09.874 30366 30366 D EveRadarDebug: Frame [1772383569821] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:10.432 30366 30366 D EveRadarDebug: Frame [1772383570362] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:10.956 30366 30366 D EveRadarDebug: Frame [1772383570900] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:11.498 30366 30366 D EveRadarDebug: Frame [1772383571438] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:12.034 30366 30366 D EveRadarDebug: Frame [1772383571975] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:12.568 30366 30366 D EveRadarDebug: Frame [1772383572511] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:13.096 30366 30366 D EveRadarDebug: Frame [1772383573052] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:13.650 30366 30366 D EveRadarDebug: Frame [1772383573589] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:14.199 30366 30366 D EveRadarDebug: Frame [1772383574130] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:14.734 30366 30366 D EveRadarDebug: Frame [1772383574665] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:15.310 30366 30366 D EveRadarDebug: Frame [1772383575206] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:15.818 30366 30366 D EveRadarDebug: Frame [1772383575743] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:16.351 30366 30366 D EveRadarDebug: Frame [1772383576281] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:16.873 30366 30366 D EveRadarDebug: Frame [1772383576819] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:17.428 30366 30366 D EveRadarDebug: Frame [1772383577355] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:17.954 30366 30366 D EveRadarDebug: Frame [1772383577895] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:18.506 30366 30366 D EveRadarDebug: Frame [1772383578433] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:19.023 30366 30366 D EveRadarDebug: Frame [1772383578976] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:19.569 30366 30366 D EveRadarDebug: Frame [1772383579509] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:20.150 30366 30366 D EveRadarDebug: Frame [1772383580044] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:20.669 30366 30366 D EveRadarDebug: Frame [1772383580586] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:21.174 30366 30366 D EveRadarDebug: Frame [1772383581123] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:21.722 30366 30366 D EveRadarDebug: Frame [1772383581662] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:22.253 30366 30366 D EveRadarDebug: Frame [1772383582199] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:22.814 30366 30366 D EveRadarDebug: Frame [1772383582738] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:23.360 30366 30366 D EveRadarDebug: Frame [1772383583277] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:23.866 30366 30366 D EveRadarDebug: Frame [1772383583814] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:24.426 30366 30366 D EveRadarDebug: Frame [1772383584350] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:24.937 30366 30366 D EveRadarDebug: Frame [1772383584890] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:25.502 30366 30366 D EveRadarDebug: Frame [1772383585430] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:26.040 30366 30366 D EveRadarDebug: Frame [1772383585967] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:26.577 30366 30366 D EveRadarDebug: Frame [1772383586505] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:27.117 30366 30366 D EveRadarDebug: Frame [1772383587043] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:27.653 30366 30366 D EveRadarDebug: Frame [1772383587582] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:28.201 30366 30366 D EveRadarDebug: Frame [1772383588120] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:28.733 30366 30366 D EveRadarDebug: Frame [1772383588655] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:29.270 30366 30366 D EveRadarDebug: Frame [1772383589197] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:29.782 30366 30366 D EveRadarDebug: Frame [1772383589736] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:30.342 30366 30366 D EveRadarDebug: Frame [1772383590273] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:30.868 30366 30366 D EveRadarDebug: Frame [1772383590810] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:31.394 30366 30366 D EveRadarDebug: Frame [1772383591347] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:31.941 30366 30366 D EveRadarDebug: Frame [1772383591886] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:32.464 30366 30366 D EveRadarDebug: Frame [1772383592423] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:33.045 30366 30366 D EveRadarDebug: Frame [1772383592963] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:33.580 30366 30366 D EveRadarDebug: Frame [1772383593499] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:34.093 30366 30366 D EveRadarDebug: Frame [1772383594038] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:34.662 30366 30366 D EveRadarDebug: Frame [1772383594581] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:35.174 30366 30366 D EveRadarDebug: Frame [1772383595116] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:35.714 30366 30366 D EveRadarDebug: Frame [1772383595653] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:36.270 30366 30366 D EveRadarDebug: Frame [1772383596192] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:36.834 30366 30366 D EveRadarDebug: Frame [1772383596729] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:37.349 30366 30366 D EveRadarDebug: Frame [1772383597267] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:37.884 30366 30366 D EveRadarDebug: Frame [1772383597810] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:38.428 30366 30366 D EveRadarDebug: Frame [1772383598344] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:38.956 30366 30366 D EveRadarDebug: Frame [1772383598880] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:39.490 30366 30366 D EveRadarDebug: Frame [1772383599421] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:40.012 30366 30366 D EveRadarDebug: Frame [1772383599958] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:40.569 30366 30366 D EveRadarDebug: Frame [1772383600494] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:41.118 30366 30366 D EveRadarDebug: Frame [1772383601035] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:41.644 30366 30366 D EveRadarDebug: Frame [1772383601571] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:42.192 30366 30366 D EveRadarDebug: Frame [1772383602109] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:42.720 30366 30366 D EveRadarDebug: Frame [1772383602647] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:43.290 30366 30366 D EveRadarDebug: Frame [1772383603187] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:43.795 30366 30366 D EveRadarDebug: Frame [1772383603724] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:44.334 30366 30366 D EveRadarDebug: Frame [1772383604266] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:44.875 30366 30366 D EveRadarDebug: Frame [1772383604799] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:45.389 30366 30366 D EveRadarDebug: Frame [1772383605338] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:45.949 30366 30366 D EveRadarDebug: Frame [1772383605877] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:46.488 30366 30366 D EveRadarDebug: Frame [1772383606415] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:47.007 30366 30366 D EveRadarDebug: Frame [1772383606951] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:47.550 30366 30366 D EveRadarDebug: Frame [1772383607491] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:48.104 30366 30366 D EveRadarDebug: Frame [1772383608029] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:48.634 30366 30366 D EveRadarDebug: Frame [1772383608565] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:49.193 30366 30366 D EveRadarDebug: Frame [1772383609106] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:49.728 30366 30366 D EveRadarDebug: Frame [1772383609643] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:50.249 30366 30366 D EveRadarDebug: Frame [1772383610181] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:50.772 30366 30366 D EveRadarDebug: Frame [1772383610723] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:51.332 30366 30366 D EveRadarDebug: Frame [1772383611257] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:51.846 30366 30366 D EveRadarDebug: Frame [1772383611795] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:52.394 30366 30366 D EveRadarDebug: Frame [1772383612338] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:52.927 30366 30366 D EveRadarDebug: Frame [1772383612876] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:53.452 30366 30366 D EveRadarDebug: Frame [1772383613406] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:53.995 30366 30366 D EveRadarDebug: Frame [1772383613948] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:54.555 30366 30366 D EveRadarDebug: Frame [1772383614486] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:55.104 30366 30366 D EveRadarDebug: Frame [1772383615026] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:55.637 30366 30366 D EveRadarDebug: Frame [1772383615567] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:56.156 30366 30366 D EveRadarDebug: Frame [1772383616100] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:56.697 30366 30366 D EveRadarDebug: Frame [1772383616638] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:57.251 30366 30366 D EveRadarDebug: Frame [1772383617178] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:57.796 30366 30366 D EveRadarDebug: Frame [1772383617715] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:58.326 30366 30366 D EveRadarDebug: Frame [1772383618256] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:58.847 30366 30366 D EveRadarDebug: Frame [1772383618791] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:59.401 30366 30366 D EveRadarDebug: Frame [1772383619330] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:46:59.938 30366 30366 D EveRadarDebug: Frame [1772383619869] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:00.458 30366 30366 D EveRadarDebug: Frame [1772383620405] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:01.017 30366 30366 D EveRadarDebug: Frame [1772383620945] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:01.541 30366 30366 D EveRadarDebug: Frame [1772383621482] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:02.100 30366 30366 D EveRadarDebug: Frame [1772383622017] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:02.625 30366 30366 D EveRadarDebug: Frame [1772383622561] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:03.154 30366 30366 D EveRadarDebug: Frame [1772383623096] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:03.705 30366 30366 D EveRadarDebug: Frame [1772383623635] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:04.243 30366 30366 D EveRadarDebug: Frame [1772383624172] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:04.762 30366 30366 D EveRadarDebug: Frame [1772383624711] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:05.329 30366 30366 D EveRadarDebug: Frame [1772383625248] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:05.846 30366 30366 D EveRadarDebug: Frame [1772383625787] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:06.397 30366 30366 D EveRadarDebug: Frame [1772383626323] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:06.910 30366 30366 D EveRadarDebug: Frame [1772383626864] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:07.472 30366 30366 D EveRadarDebug: Frame [1772383627402] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:08.024 30366 30366 D EveRadarDebug: Frame [1772383627942] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:08.550 30366 30366 D EveRadarDebug: Frame [1772383628476] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:09.073 30366 30366 D EveRadarDebug: Frame [1772383629016] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:09.622 30366 30366 D EveRadarDebug: Frame [1772383629553] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:10.166 30366 30366 D EveRadarDebug: Frame [1772383630091] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:10.686 30366 30366 D EveRadarDebug: Frame [1772383630629] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:11.241 30366 30366 D EveRadarDebug: Frame [1772383631168] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:11.778 30366 30366 D EveRadarDebug: Frame [1772383631706] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:12.305 30366 30366 D EveRadarDebug: Frame [1772383632244] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:12.864 30366 30366 D EveRadarDebug: Frame [1772383632784] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:13.397 30366 30366 D EveRadarDebug: Frame [1772383633319] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:13.958 30366 30366 D EveRadarDebug: Frame [1772383633859] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:14.458 30366 30366 D EveRadarDebug: Frame [1772383634398] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:14.991 30366 30366 D EveRadarDebug: Frame [1772383634934] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:15.532 30366 30366 D EveRadarDebug: Frame [1772383635472] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:16.080 30366 30366 D EveRadarDebug: Frame [1772383636012] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:16.644 30366 30366 D EveRadarDebug: Frame [1772383636548] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:17.155 30366 30366 D EveRadarDebug: Frame [1772383637086] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:17.703 30366 30366 D EveRadarDebug: Frame [1772383637627] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:18.246 30366 30366 D EveRadarDebug: Frame [1772383638162] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:18.758 30366 30366 D EveRadarDebug: Frame [1772383638703] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:19.292 30366 30366 D EveRadarDebug: Frame [1772383639241] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:19.834 30366 30366 D EveRadarDebug: Frame [1772383639777] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:20.373 30366 30366 D EveRadarDebug: Frame [1772383640317] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:20.924 30366 30366 D EveRadarDebug: Frame [1772383640854] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:21.471 30366 30366 D EveRadarDebug: Frame [1772383641392] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:22.002 30366 30366 D EveRadarDebug: Frame [1772383641936] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:22.549 30366 30366 D EveRadarDebug: Frame [1772383642471] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:23.078 30366 30366 D EveRadarDebug: Frame [1772383643005] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:23.593 30366 30366 D EveRadarDebug: Frame [1772383643544] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:24.157 30366 30366 D EveRadarDebug: Frame [1772383644081] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:24.702 30366 30366 D EveRadarDebug: Frame [1772383644621] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:25.231 30366 30366 D EveRadarDebug: Frame [1772383645158] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:25.771 30366 30366 D EveRadarDebug: Frame [1772383645696] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:26.306 30366 30366 D EveRadarDebug: Frame [1772383646236] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:26.820 30366 30366 D EveRadarDebug: Frame [1772383646771] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:27.383 30366 30366 D EveRadarDebug: Frame [1772383647310] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:27.921 30366 30366 D EveRadarDebug: Frame [1772383647850] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:28.449 30366 30366 D EveRadarDebug: Frame [1772383648391] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:29.000 30366 30366 D EveRadarDebug: Frame [1772383648927] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:29.548 30366 30366 D EveRadarDebug: Frame [1772383649465] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:30.069 30366 30366 D EveRadarDebug: Frame [1772383650002] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:30.602 30366 30366 D EveRadarDebug: Frame [1772383650542] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:31.149 30366 30366 D EveRadarDebug: Frame [1772383651078] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:31.698 30366 30366 D EveRadarDebug: Frame [1772383651615] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:32.223 30366 30366 D EveRadarDebug: Frame [1772383652158] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:32.763 30366 30366 D EveRadarDebug: Frame [1772383652692] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:33.340 30366 30366 D EveRadarDebug: Frame [1772383653231] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:33.837 30366 30366 D EveRadarDebug: Frame [1772383653773] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:34.364 30366 30366 D EveRadarDebug: Frame [1772383654306] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0
+03-02 01:47:34.896 30366 30366 D EveRadarDebug: Frame [1772383654841] | cropped: 235x132 | Total:0 | E:0 | F:0 | N:0

@@ -1,0 +1,50 @@
+=== Frame 0 [1772370364602] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:15
+
+
+=== Frame 1 [1772370365127] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:18
+
+
+=== Frame 2 [1772370365646] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:20
+
+
+=== Frame 3 [1772370367857] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:13
+
+
+=== Frame 4 [1772370368364] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:16
+
+
+=== Frame 5 [1772370368887] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:16
+
+
+=== Frame 6 [1772370369393] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:17
+
+
+=== Frame 7 [1772370369905] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:18
+
+
+=== Frame 8 [1772370370412] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:22
+
+
+=== Frame 9 [1772370370920] ===
+E:1 | N:0 | Rows:1
+ -> [RED AREA DETECTED] Y:64-349 Px:18
+
+
